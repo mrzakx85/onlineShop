@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>درباره ما</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- 1) Mobile menu button + side navbar (only on mobile) -->
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="side-nav" id="sideNav">
+      <div class="side-nav-top">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <button class="side-close" id="closeBtn" aria-label="Close menu">
+          ✕
+        </button>
+      </div>
+      <div class="side-links" id="sideLinks"></div>
+      <div class="side-actions" id="sideActions"></div>
+    </aside>
+
+    <!-- 2) Top navbar (desktop) -->
+    <header id="navbar-box">
+      <div class="nav-left">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <div class="navItems-box" id="navbarItems"></div>
+      </div>
+      <div id="navbarActions"></div>
+    </header>
+
+    <!-- 3) Fixed navbar that slides down after scrolling (desktop) -->
+    <header class="slider-navbar-box">
+      <div class="nav-left">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <div class="navItems-box" id="sliderNavItems"></div>
+      </div>
+      <div id="sliderActions"></div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero-text">
+          <h1 class="hero-title">ما کی هستیم؟</h1>
+          <p class="hero-info">
+            ما یک فروشگاه اینترنتی هستیم که خرید را برای همه ساده می‌کند. هدف ما
+            این است که شما بدون خروج از خانه، کالای مناسب را با قیمت مناسب پیدا
+            کنید. هر کالا قبل از ارسال بررسی می‌شود و تیم پشتیبانی ما هر روز
+            آماده کمک به شماست. ما از یک ایده کوچک شروع کردیم و امروز هزاران
+            کاربر از ما خرید می‌کنند.
+          </p>
+          <div class="hero-buttons">
+            <button class="btn-primary" id="heroShopBtn">بریم فروشگاه</button>
+            <button class="btn-outline" id="heroFaqBtn">سؤالات متداول</button>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <img class="hv1" src="../images/playstation.png" alt="" />
+          <img class="hv2" src="../images/clothes.png" alt="" />
+          <img class="hv3" src="../images/airpod.png" alt="" />
+        </div>
+      </section>
+
+      <!-- Our story -->
+      <section class="story">
+        <h2
+          class="section-title"
+          style="text-align: right; width: 95%; margin: 1rem auto"
+        >
+          داستان ما
+        </h2>
+        <p class="story-text">
+          همه چیز با یک سؤال ساده شروع شد: «چرا خرید اینترنتی باید سخت و
+          نگران‌کننده باشد؟» ما تصمیم گرفتیم فروشگاهی بسازیم که در آن عکس‌ها
+          واضح، قیمت‌ها روشن و پرداخت امن باشد. امروز هر هفته کالاهای تازه به
+          سایت اضافه می‌کنیم و به نظرات شما گوش می‌دهیم، چون سایت ما با کمک شما
+          بهتر می‌شود.
+        </p>
+      </section>
+
+      <!-- Values (made by about.js) -->
+      <section class="values">
+        <h2 class="section-title">چرا ما؟</h2>
+        <div class="values-grid" id="valuesGrid"></div>
+      </section>
+
+      <!-- Team (made by about.js) -->
+      <section class="team">
+        <h2 class="section-title">تیم ما</h2>
+        <div class="team-grid" id="teamGrid"></div>
+      </section>
+
+      <!-- FAQ (made by about.js) -->
+      <section class="faq" id="faq">
+        <h2 class="section-title">سؤالات متداول</h2>
+        <div class="faq-list" id="faqList"></div>
+      </section>
+
+      <!-- Call to action -->
+      <section class="cta">
+        <h2 class="cta-title">آماده خرید هستید؟</h2>
+        <p class="cta-info">
+          همین حالا محصولات ما را ببینید و بهترین را انتخاب کنید.
+        </p>
+        <button class="cta-btn" id="ctaBtn">رفتن به فروشگاه</button>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سرویس ها و اعتبار ویژه</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- 1) Mobile menu button + side navbar (only on mobile) -->
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="side-nav" id="sideNav">
+      <div class="side-nav-top">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <button class="side-close" id="closeBtn" aria-label="Close menu">
+          ✕
+        </button>
+      </div>
+      <div class="side-links" id="sideLinks"></div>
+      <div class="side-actions" id="sideActions"></div>
+    </aside>
+
+    <!-- 2) Top navbar (desktop) -->
+    <header id="navbar-box">
+      <div class="nav-left">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <div class="navItems-box" id="navbarItems"></div>
+      </div>
+      <div id="navbarActions"></div>
+    </header>
+
+    <!-- 3) Fixed navbar that slides down after scrolling (desktop) -->
+    <header class="slider-navbar-box">
+      <div class="nav-left">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <div class="navItems-box" id="sliderNavItems"></div>
+      </div>
+      <div id="sliderActions"></div>
+    </header>
+
+    <main>
+      <section class="page-head">
+        <h1 class="page-title">سرویس ها و اعتبار ویژه</h1>
+        <p class="page-sub">
+          با اعتبار ویژه، سرویس‌های بیشتری برای خرید راحت‌تر فعال کنید. اعتبار
+          بخرید و هر سرویس را وقتی خواستید فعال کنید.
+        </p>
+      </section>
+
+      <!-- Credit balance (made by services.js) -->
+      <section
+        class="balance-card"
+        id="balanceCard"
+        aria-live="polite"
+      ></section>
+
+      <!-- Services (made by services.js) -->
+      <section class="block">
+        <h2 class="section-title">سرویس های ما</h2>
+        <div class="services-grid" id="servicesGrid"></div>
+      </section>
+
+      <!-- Credit plans (made by services.js) -->
+      <section class="block" id="plans">
+        <h2 class="section-title">بسته های اعتبار ویژه</h2>
+        <div class="plans-grid" id="plansGrid"></div>
+      </section>
+
+      <!-- How it works (made by services.js) -->
+      <section class="block">
+        <h2 class="section-title">چطور کار می‌کند؟</h2>
+        <div class="steps-grid" id="stepsGrid"></div>
+      </section>
+
+      <!-- Link to contact page -->
+      <section class="help-box">
+        <p>درباره سرویس‌ها یا اعتبار سؤالی دارید؟</p>
+        <button type="button" class="btn-outline-white" id="contactBtn">
+          ارتباط با ما
+        </button>
+      </section>
+    </main>
+
+    <!-- Confirm purchase modal -->
+    <dialog class="buy-modal" id="buyModal" aria-labelledby="buyTitle">
+      <div class="buy-box">
+        <h2 class="buy-title" id="buyTitle">تایید خرید اعتبار</h2>
+        <dl class="buy-rows" id="buyRows"></dl>
+        <div class="buy-actions">
+          <button type="button" class="btn-outline" id="buyCancel">
+            انصراف
+          </button>
+          <button type="button" class="btn-primary" id="buyConfirm">
+            تایید و پرداخت
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Message (error or success) -->
+    <div class="toast" id="toast" hidden>
+      <span class="toast-icon" id="toastIcon" aria-hidden="true"></span>
+      <p class="toast-text" id="toastText"></p>
+      <button
+        type="button"
+        class="toast-action"
+        id="toastAction"
+        hidden
+      ></button>
+      <button
+        type="button"
+        class="toast-close"
+        id="toastClose"
+        aria-label="بستن"
+      >
+        ✕
+      </button>
+    </div>
+
+    <script src="./auth.js"></script>
+    <script src="./main.js"></script>
+  </body>
+</html>

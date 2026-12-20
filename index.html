@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Mobile menu button (only visible on mobile) -->
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+    <!-- Mobile side navbar (only visible on mobile) -->
+    <div class="overlay" id="overlay"></div>
+    <aside class="side-nav" id="sideNav">
+      <div class="side-nav-top">
+        <img src="./images/logo.png" alt="" class="logo" />
+        <button class="side-close" id="closeBtn" aria-label="Close menu">
+          ✕
+        </button>
+      </div>
+      <!-- Buttons are made by main.js -->
+      <div class="side-links" id="sideLinks"></div>
+      <!-- Buttons are made by main.js -->
+      <div class="side-actions" id="sideActions"></div>
+    </aside>
+
+    <header id="navbar-box">
+      <div class="nav-left">
+        <img src="./images/logo.png" alt="" class="logo" />
+        <!-- Buttons are made by main.js -->
+        <div class="navItems-box" id="navbarItems"></div>
+      </div>
+      <!-- Buttons are made by main.js -->
+      <div id="navbarActions"></div>
+    </header>
+
+    <header class="slider-navbar-box">
+      <div class="nav-left">
+        <img src="./images/logo.png" alt="" class="logo" />
+        <!-- Buttons are made by main.js (with ids) -->
+        <div class="navItems-box" id="sliderNavItems"></div>
+      </div>
+      <!-- Buttons are made by main.js -->
+      <div id="sliderActions"></div>
+    </header>
+
+    <main>
+      <div class="top-box">
+        <div class="parent">
+          <div class="div1">
+            <img
+              style="width: 60%; height: fit-content; transform: rotate(-10deg)"
+              src="./images/playstation.png"
+              alt=""
+            />
+          </div>
+          <div class="div2">
+            <img
+              style="width: 90%; transform: rotate(-20deg)"
+              src="./images/clothes.png"
+              alt=""
+            />
+          </div>
+          <div class="div3">
+            <img
+              style="width: 95%; transform: rotate(20deg)"
+              src="./images/airpod.png"
+              alt=""
+            />
+          </div>
+        </div>
+
+        <div class="topBox-info">
+          <p class="top-title">هرچی که بخوای اینجا هست</p>
+          <p class="top-info">
+            به فروشگاه اینترنتی ما خوش آمدید! اینجا می‌توانید هزاران کالا را از
+            دسته‌بندی‌های مختلف پیدا کنید. لوازم دیجیتال، پوشاک، لوازم خانگی و
+            کتاب، همه در یک مکان هستند. هر کالا توضیحات کامل، عکس‌های واضح و
+            قیمت مناسب دارد. می‌توانید بدون خروج از خانه، راحت خرید کنید و در
+            وقت و هزینه صرفه‌جویی کنید. پرداخت در سایت امن است و اطلاعات شما
+            محفوظ می‌ماند. سفارش‌ها با سرعت بالا به دست شما می‌رسند. اگر از کالا
+            راضی نبودید، می‌توانید آن را در مدت مشخص مرجوع کنید. تیم پشتیبانی ما
+            هر روز آماده پاسخ به سؤالات شماست. با عضویت در سایت، از تخفیف‌ها و
+            پیشنهادهای ویژه استفاده کنید. خرید آسان، سریع و مطمئن را با ما تجربه
+            کنید!
+          </p>
+
+          <div>
+            <button class="top-title-btn1">بریم فروشگاه</button>
+            <button class="top-title-btn2">درباره ما</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-box">
+        <div class="about-web" style="border-left: 1px solid #f6f9ff">
+          <p class="about-title">کاربران آنلاین</p>
+          <p class="about-persent">0</p>
+        </div>
+        <div class="about-web" style="border-left: 1px solid #f6f9ff">
+          <p class="about-title">میانگین خرید سالانه</p>
+          <p class="about-persent">0</p>
+        </div>
+        <div class="about-web" style="border-left: 1px solid #f6f9ff">
+          <p class="about-title">فروشگاه های فعال</p>
+          <p class="about-persent">0</p>
+        </div>
+        <div class="about-web">
+          <p class="about-title">خرید های امروز</p>
+          <p class="about-persent">0</p>
+        </div>
+      </div>
+
+      <div class="gridImg-box">
+        <div class="grid-info">
+          <p class="grid-tit">عکس های بیشتر میخوای؟</p>
+          <p class="grid-inf">
+            در فروشگاه ما، کیفیت کالا مهم‌ترین اولویت ماست و همه محصولات قبل از ارسال بررسی می‌شوند
+          </p>
+        </div>
+        <div class="grid-styled1">
+          <img style="width: 100%" src="./images/gridImg1.png" alt="" />
+        </div>
+        <div class="grid-styled2">
+          <img style="width: 100%" src="./images/gridImg1.png" alt="" />
+        </div>
+        <div class="grid-styled3">
+          <img style="width: 100%" src="./images/gridImg1.png" alt="" />
+        </div>
+        <div class="grid-styled4">
+          <img style="width: 100%" src="./images/gridImg1.png" alt="" />
+        </div>
+        <button class="grid-btn">مشاهده بیشتر</button>
+      </div>
+
+      <p class="moreinfo-inf">
+        در فروشگاه ما، کیفیت کالا مهم‌ترین اولویت ماست و همه محصولات قبل از
+        ارسال بررسی می‌شوند. شما می‌توانید قیمت‌ها را مقایسه کنید و با نظرات
+        خریداران قبلی، انتخاب بهتری داشته باشید. هر هفته کالاهای تازه به سایت
+        اضافه می‌شود و همیشه چیز جدیدی برای دیدن وجود دارد. مشتریان وفادار ما از
+        کد تخفیف و ارسال رایگان در خرید‌های بعدی لذت می‌برند..
+      </p>
+
+      <!-- Few Products -->
+      <div class="search-find">
+        <!-- See Products -->
+        <div class="products-topic">
+          <p class="topic-tit">بیا محصولاتو ببینیم</p>
+          <p class="topic-inf">
+            هر محصولی که بخوای اینجا هست ، فقط کافیه یکم بگردی . از اسباب بازی
+            تا طلا رو میتونی از اینجا خریداری کنی .
+          </p>
+          <button class="seeProd-btn">بریم ببینیم</button>
+        </div>
+        <!-- Products Box -->
+        <div class="founded-products" id="productsBox">
+          <!-- Products -->
+        </div>
+      </div>
+
+      <div></div>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

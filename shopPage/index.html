@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فروشگاه</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- 1) Mobile menu button + side navbar (only on mobile) -->
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="side-nav" id="sideNav">
+      <div class="side-nav-top">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <button class="side-close" id="closeBtn" aria-label="Close menu">
+          ✕
+        </button>
+      </div>
+      <div class="side-links" id="sideLinks"></div>
+      <div class="side-actions" id="sideActions"></div>
+    </aside>
+
+    <!-- 2) Top navbar (desktop) -->
+    <header id="navbar-box">
+      <div class="nav-left">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <div class="navItems-box" id="navbarItems"></div>
+      </div>
+      <div id="navbarActions"></div>
+    </header>
+
+    <!-- 3) Fixed navbar that slides down after scrolling (desktop) -->
+    <header class="slider-navbar-box">
+      <div class="nav-left">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <div class="navItems-box" id="sliderNavItems"></div>
+      </div>
+      <div id="sliderActions"></div>
+    </header>
+
+    <main>
+      <!-- Top categories -->
+      <div class="categories"></div>
+
+      <section class="shop-head">
+        <h1 class="shop-title">فروشگاه</h1>
+        <p class="shop-sub">همه محصولات را اینجا ببینید و جستجو کنید.</p>
+      </section>
+
+      <!-- Search, sort and cart -->
+      <section class="toolbar">
+        <input
+          type="search"
+          id="searchInput"
+          class="search"
+          placeholder="جستجوی محصول..."
+          aria-label="جستجوی محصول"
+        />
+
+        <!-- Custom select -->
+        <div class="dropdown" id="sortDropdown">
+          <button
+            type="button"
+            class="dropdown-btn"
+            id="sortBtn"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+          >
+            <span class="dropdown-hint">مرتب سازی:</span>
+            <span class="dropdown-value" id="sortLabel">پیش فرض</span>
+            <span class="chev" aria-hidden="true"></span>
+          </button>
+          <ul class="dropdown-list" id="sortList" role="listbox" hidden></ul>
+        </div>
+
+        <!-- Cart button (opens the modal) -->
+        <button type="button" class="cart-btn" id="cartBtn">
+          <span aria-hidden="true"></span>
+          سبد خرید
+          <span class="cart-badge" id="cartCount">۰</span>
+        </button>
+      </section>
+
+      <div class="chips" id="categoryChips"></div>
+      <p class="result-count" id="resultCount"></p>
+
+      <!-- Loading / error message for the API -->
+      <div class="status" id="statusBox" hidden>
+        <div class="spinner" id="spinner"></div>
+        <p id="statusText"></p>
+        <button type="button" class="retry-btn" id="retryBtn" hidden>
+          تلاش دوباره
+        </button>
+      </div>
+
+      <!-- Products are made by shop.js -->
+      <section class="products-grid" id="productsGrid"></section>
+
+      <p class="empty" id="emptyMsg" hidden>
+        محصولی پیدا نشد. کلمه دیگری را جستجو کنید یا فیلتر را تغییر دهید.
+      </p>
+    </main>
+
+    <!-- Cart modal -->
+    <dialog class="cart-modal" id="cartModal" aria-labelledby="cartTitle">
+      <div class="modal-box">
+        <div class="modal-head">
+          <h2 class="modal-title" id="cartTitle">سبد خرید</h2>
+          <button
+            type="button"
+            class="modal-close"
+            id="cartClose"
+            aria-label="بستن"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="modal-items" id="cartItems"></div>
+        <p class="modal-empty" id="cartEmpty">سبد خرید شما خالی است.</p>
+
+        <div class="modal-foot" id="cartFoot">
+          <div class="modal-total">
+            <span>جمع کل:</span>
+            <strong id="cartTotal">۰ تومان</strong>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="modal-clear" id="cartClear">
+              خالی کردن سبد
+            </button>
+            <button type="button" class="modal-pay">ادامه خرید</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

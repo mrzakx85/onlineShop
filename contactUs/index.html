@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ارتباط با ما</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- 1) Mobile menu button + side navbar (only on mobile) -->
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="side-nav" id="sideNav">
+      <div class="side-nav-top">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <button class="side-close" id="closeBtn" aria-label="Close menu">
+          ✕
+        </button>
+      </div>
+      <div class="side-links" id="sideLinks"></div>
+      <div class="side-actions" id="sideActions"></div>
+    </aside>
+
+    <!-- 2) Top navbar (desktop) -->
+    <header id="navbar-box">
+      <div class="nav-left">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <div class="navItems-box" id="navbarItems"></div>
+      </div>
+      <div id="navbarActions"></div>
+    </header>
+
+    <!-- 3) Fixed navbar that slides down after scrolling (desktop) -->
+    <header class="slider-navbar-box">
+      <div class="nav-left">
+        <a href="../index.html"
+          ><img src="../images/logo.png" alt="" class="logo"
+        /></a>
+        <div class="navItems-box" id="sliderNavItems"></div>
+      </div>
+      <div id="sliderActions"></div>
+    </header>
+
+    <main>
+      <section class="contact-head">
+        <h1 class="contact-title">ارتباط با ما</h1>
+        <p class="contact-sub">
+          سؤال یا مشکلی دارید؟ پیام خود را بنویسید. تیم پشتیبانی ما هر روز آماده
+          پاسخ به شماست.
+        </p>
+      </section>
+
+      <div class="contact-layout">
+        <!-- Contact information (made by contact.js) -->
+        <aside
+          class="info-list"
+          id="infoList"
+          aria-label="اطلاعات تماس"
+        ></aside>
+
+        <!-- Message form -->
+        <section class="form-card" aria-labelledby="formTitle">
+          <h2 class="form-title" id="formTitle">پیام خود را بنویسید</h2>
+
+          <form id="contactForm" novalidate>
+            <div class="fields-row">
+              <div class="field">
+                <label for="nameInput">نام و نام خانوادگی</label>
+                <input
+                  id="nameInput"
+                  type="text"
+                  autocomplete="name"
+                  aria-describedby="nameError"
+                />
+                <p class="field-error" id="nameError" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="emailInput">ایمیل</label>
+                <input
+                  id="emailInput"
+                  type="email"
+                  dir="ltr"
+                  autocomplete="email"
+                  placeholder="name@example.com"
+                  aria-describedby="emailError"
+                />
+                <p class="field-error" id="emailError" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="fields-row">
+              <div class="field">
+                <label for="phoneInput">شماره موبایل (اختیاری)</label>
+                <input
+                  id="phoneInput"
+                  type="tel"
+                  dir="ltr"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  placeholder="09123456789"
+                  aria-describedby="phoneError"
+                />
+                <p class="field-error" id="phoneError" aria-live="polite"></p>
+              </div>
+
+              <!-- Custom select -->
+              <div class="field">
+                <span class="label" id="subjectLabel">موضوع</span>
+                <div class="dropdown" id="subjectDropdown">
+                  <button
+                    type="button"
+                    class="dropdown-btn"
+                    id="subjectBtn"
+                    aria-haspopup="listbox"
+                    aria-expanded="false"
+                    aria-labelledby="subjectLabel subjectValue"
+                    aria-describedby="subjectError"
+                  >
+                    <span
+                      class="dropdown-value is-placeholder"
+                      id="subjectValue"
+                      >انتخاب کنید</span
+                    >
+                    <span class="chev" aria-hidden="true"></span>
+                  </button>
+                  <ul
+                    class="dropdown-list"
+                    id="subjectList"
+                    role="listbox"
+                    hidden
+                  ></ul>
+                </div>
+                <p class="field-error" id="subjectError" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="messageInput">پیام</label>
+              <textarea
+                id="messageInput"
+                rows="6"
+                maxlength="500"
+                aria-describedby="messageError messageCount"
+              ></textarea>
+              <div class="message-meta">
+                <p class="field-error" id="messageError" aria-live="polite"></p>
+                <p class="char-count" id="messageCount">۰ / ۵۰۰</p>
+              </div>
+            </div>
+
+            <button type="submit" class="submit-btn" id="submitBtn">
+              ارسال پیام
+            </button>
+          </form>
+
+          <!-- Shown after the message is sent -->
+          <div class="form-success" id="formSuccess" hidden tabindex="-1">
+            <div class="success-icon" aria-hidden="true">✅</div>
+            <h3 class="success-title">پیام شما ارسال شد</h3>
+            <p class="success-text">
+              از پیام شما ممنونیم. تیم ما به زودی به شما پاسخ می‌دهد.
+            </p>
+            <button type="button" class="btn-outline" id="newMessageBtn">
+              ارسال پیام جدید
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Link to FAQ -->
+      <section class="faq-link">
+        <p>جواب سؤال خود را سریع‌تر می‌خواهید؟</p>
+        <button type="button" class="btn-outline" id="faqBtn">
+          سؤالات متداول
+        </button>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
